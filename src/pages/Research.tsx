@@ -37,7 +37,7 @@ const Research = () => {
             variants={fadeIn}
           >
             <h1 className="text-4xl md:text-5xl font-display text-navy mb-4">Research Interests</h1>
-            <h2 className="text-lg md:text-xl leading-relaxed mb-8">Currently, I am interested in questions involving the ‘life cycles’ of social interaction.</h2>
+            <h2 className="text-lg md:text-xl leading-relaxed mb-8">I am interested in studying cognition and affect over the course of social interactions.</h2>
           </motion.div>
           
           <motion.div 
@@ -61,7 +61,7 @@ const Research = () => {
               <ResearchItem title="During">
                 <div className="prose prose-lg max-w-none">
                   <p className="text-base md:text-lg mb-4 italic">
-                    Interpersonal mechanisms of emotional connection.
+                    Interpersonal mechanisms and subjective perception.
                   </p>
 
                   <p className="text-base md:text-lg mb-4">
