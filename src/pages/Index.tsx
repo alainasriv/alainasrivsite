@@ -69,13 +69,6 @@ const Index = () => {
           >
             I graduated from the University of Wisconsin–Madison in 2025 with a Bachelors in Computer Science. My next step is to pursue a PhD in the brain sciences. 
           </motion.p>
-          
-          <motion.p 
-            className="text-lg md:text-xl leading-relaxed mb-8"
-            variants={fadeIn}
-          >
-            My broad research goal is to study social connection. I am motivated to do so primarily because I believe understanding connection and social thought is key to creating solutions that can improve societal well-being.
-          </motion.p>
 
           <motion.p 
             className="text-lg md:text-xl leading-relaxed mb-8"

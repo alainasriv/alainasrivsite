@@ -65,7 +65,7 @@ const Research = () => {
                   </p>
 
                   <p className="text-base md:text-lg mb-4">
-                    What linguistic or behavioral mechanisms contribute to people feeling connected during an interaction? Also — how does choosing to be empathetic or curious during an interaction affect perceptions of connection?
+                    What linguistic or behavioral mechanisms contribute to people feeling emotionally connected during an interaction? Also — how does choosing to be empathetic or curious during an interaction affect perceptions of connection?
                   </p>
                 </div>
               </ResearchItem>
