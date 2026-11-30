@@ -37,7 +37,12 @@ const Research = () => {
             variants={fadeIn}
           >
             <h1 className="text-4xl md:text-5xl font-display text-navy mb-4">Research Interests</h1>
-            <h2 className="text-lg md:text-xl leading-relaxed mb-8">I am interested in studying cognition and affect over the course of social interactions.</h2>
+            <h2 className="text-lg md:text-xl leading-relaxed mb-8">
+              The broader goal: study human <strong>connection</strong>.
+            </h2>
+            <h2 className="text-lg md:text-xl leading-relaxed mb-8">
+              How I want to approach that goal: study cognition and affect around <strong>interaction</strong>.
+            </h2>
           </motion.div>
           
           <motion.div 
@@ -48,36 +53,24 @@ const Research = () => {
               
               <ResearchItem title="Pre" defaultOpen={false}>
                 <div className="prose prose-lg max-w-none">
-                  <p className="text-base md:text-lg mb-4 italic">
-                    Expectations, beliefs, and the choice to interact.
-                  </p>
-
                   <p className="text-base md:text-lg mb-4">
-                    What do people believe or expect from an interaction before it starts?
+                    What do people believe or expect from an interaction before it starts? Why do people choose to interact at all?
                   </p>
                 </div>
               </ResearchItem>
 
               <ResearchItem title="During">
                 <div className="prose prose-lg max-w-none">
-                  <p className="text-base md:text-lg mb-4 italic">
-                    Interpersonal mechanisms and subjective perception.
-                  </p>
-
                   <p className="text-base md:text-lg mb-4">
-                    What linguistic or behavioral mechanisms contribute to people feeling emotionally connected during an interaction? Also — how does choosing to be empathetic or curious during an interaction affect perceptions of connection?
+                    What linguistic or behavioral mechanisms contribute to people feeling emotionally connected during an interaction? How accurately do people read and anticipate a partner's emotional changes in real time?
                   </p>
                 </div>
               </ResearchItem>
               
               <ResearchItem title="Post">
                 <div className="prose prose-lg max-w-none">
-                  <p className="text-base md:text-lg mb-4 italic">
-                  Emotional and cognitive consequences.
-                  </p>
-
                   <p className="text-base md:text-lg mb-4">
-                    What aspects of the interaction were most important in forming post-interaction emotions and judgments?
+                    What aspects of the interaction were most important in forming post-interaction emotions and judgments? How do those judgments change what people expect from their next interaction?
                   </p>
                 </div>
               </ResearchItem>
