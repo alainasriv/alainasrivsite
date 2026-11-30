@@ -75,7 +75,7 @@ const Writing = () => {
           transition={{ duration: 0.6, delay: 0.4 }}
         >
           <h2 className="text-2xl md:text-3xl font-display text-navy mb-8">
-            Most of my nonfiction writing is featured in my blog below.
+            Alaina's Blog
           </h2>
           
           <div className="space-y-6">
