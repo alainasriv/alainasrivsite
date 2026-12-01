@@ -41,7 +41,7 @@ const Research = () => {
               The broader goal: study human <strong>connection</strong>.
             </h2>
             <h2 className="text-lg md:text-xl leading-relaxed mb-8">
-              How I want to approach that goal: study cognition and affect updates around <strong>interaction</strong>.
+              How I want to approach that goal: study how cognition and affect updates around <strong>interaction</strong>.
             </h2>
           </motion.div>
           
