@@ -38,10 +38,7 @@ const Research = () => {
           >
             <h1 className="text-4xl md:text-5xl font-display text-navy mb-4">Research Interests</h1>
             <h2 className="text-lg md:text-xl leading-relaxed mb-8">
-              The broader goal: study human <strong>connection</strong>.
-            </h2>
-            <h2 className="text-lg md:text-xl leading-relaxed mb-8">
-              How I want to approach that goal: study how cognition and affect updates around <strong>interaction</strong>.
+              I want to study human <strong>connection</strong> through <strong>interaction</strong>.
             </h2>
           </motion.div>
           
@@ -54,7 +51,7 @@ const Research = () => {
               <ResearchItem title="Pre" defaultOpen={false}>
                 <div className="prose prose-lg max-w-none">
                   <p className="text-base md:text-lg mb-4">
-                    What do people believe or expect from an interaction before it starts? Why do people choose to interact at all?
+                    What do people expect from an interaction before it starts? Why do people choose to interact at all?
                   </p>
                 </div>
               </ResearchItem>
